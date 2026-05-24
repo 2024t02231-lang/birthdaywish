@@ -1,0 +1,71 @@
+/* Existing styles from your startpage.html  */
+body, html { 
+    margin: 0; 
+    padding: 0; 
+    height: 100%; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    background-color: #16406b; 
+    font-family: 'Arial Black', sans-serif;
+    overflow: hidden; /* Prevents scrollbars if emojis are near edges */
+}
+
+.container { 
+    width: 100%; 
+    height: 100vh; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    position: relative;
+    z-index: 10; /* Keeps the card on top */
+}
+
+/* Emoji Styling */
+.emoji {
+    position: absolute;
+    width: 60px; /* Adjust size as needed */
+    height: auto;
+    z-index: 1;
+    pointer-events: none; /* Makes sure you can still click the start button */
+}
+
+/* Specific Positions for each emoji */
+.e1 { top: 10%; left: 10%; transform: rotate(-15deg); }
+.e2 { top: 15%; right: 15%; transform: rotate(10deg); width: 40px; }
+.e3 { bottom: 20%; left: 12%; transform: rotate(-5deg); }
+.e4 { bottom: 10%; right: 10%; transform: rotate(15deg); }
+.e5 { top: 50%; left: 5%; transform: translateY(-50%); width: 70px; }
+.e6 { top: 50%; right: 5%; transform: translateY(-50%); width: 70px; }
+.e7 { top: 5%; left: 45%; transform: rotate(5deg); width: 50px; }
+
+/* Existing Card Styles  */
+.card { 
+    background-color: #16406b; 
+    width: 350px; 
+    height: 480px; 
+    border-radius: 20px; 
+    display: flex; 
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center; 
+    text-align: center; 
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2); 
+}
+
+.title-large { font-size: 3.5rem; margin: 0; letter-spacing: 5px; color: black; line-height: 1; }
+.title-small { font-size: 1.5rem; color: white; margin: 15px 0; font-family: 'Arial', sans-serif; font-weight: bold; }
+.btn-start { 
+    background-color: #a7f3d0; 
+    border: none; 
+    padding: 10px 35px; 
+    border-radius: 50px; 
+    font-weight: bold; 
+    font-size: 1rem; 
+    cursor: pointer; 
+    margin-top: 40px; 
+    text-decoration: none; 
+    color: black; 
+    transition: transform 0.2s; 
+}
+.btn-start:hover { transform: scale(1.05); }

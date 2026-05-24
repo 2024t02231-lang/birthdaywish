@@ -1,0 +1,122 @@
+/* Base Layout */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #16406b;
+    font-family: sans-serif;
+}
+
+.container {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Dark Blue Card */
+.card {
+    background-color: #16406b;
+    width: 400px;
+    height: 500px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* Top Right Arrow */
+.btn-next-top {
+    position: absolute;
+    top: 25px;
+    right: 25px;
+    color: #1a1a1a; /* Dark circle arrow color */
+    font-size: 1.8rem;
+    text-decoration: none;
+    transition: opacity 0.2s;
+    z-index: 10;
+}
+
+.btn-next-top:hover {
+    opacity: 0.7;
+}
+
+/* Centered Grey Photo Area */
+.large-photo-frame {
+    background-color: #16406b;
+    width: 85%;
+    height: 75%;
+    border-radius: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.large-photo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit:contain;
+    background-color: #16406b; /* Ensures image fills the square nicely */
+}
+/* Container to hold all floating emojis */
+.emoji-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none; /* Allows you to click through them to buttons below */
+    z-index: 1; /* Keeps them above the background but below the main card */
+}
+
+/* Base style for all decorative images */
+.emoji {
+    position: absolute;
+    width: 60px; /* Adjust this to change the overall size */
+    height: auto;
+    opacity: 0.9;
+}
+
+/* Individual positions for each image */
+.e1 { top: 10%; left: 8%; transform: rotate(-15deg); }
+.e2 { top: 15%; right: 12%; transform: rotate(10deg); width: 45px; }
+.e3 { bottom: 15%; left: 10%; transform: rotate(-10deg); }
+.e4 { bottom: 12%; right: 8%; transform: rotate(15deg); }
+.e5 { top: 45%; left: 5%; transform: rotate(-5deg); width: 75px; }
+.e6 { top: 48%; right: 5%; transform: rotate(5deg); width: 75px; }
+.e7 { top: 5%; left: 45%; transform: rotate(5deg); width: 55px; }
+/* Container to hold all floating emojis */
+.emoji-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none; /* Allows you to click through them to buttons below */
+    z-index: 1; /* Keeps them above the background but below the main card */
+}
+
+/* Base style for all decorative images */
+.emoji {
+    position: absolute;
+    width: 60px; /* Adjust this to change the overall size */
+    height: auto;
+    opacity: 0.9;
+}
+
+/* Individual positions for each image */
+.e1 { top: 10%; left: 8%; transform: rotate(-15deg); }
+.e2 { top: 15%; right: 12%; transform: rotate(10deg); width: 45px; }
+.e3 { bottom: 15%; left: 10%; transform: rotate(-10deg); }
+.e4 { bottom: 12%; right: 8%; transform: rotate(15deg); }
+.e5 { top: 45%; left: 5%; transform: rotate(-5deg); width: 75px; }
+.e6 { top: 48%; right: 5%; transform: rotate(5deg); width: 75px; }
+.e7 { top: 5%; left: 45%; transform: rotate(5deg); width: 55px; }
